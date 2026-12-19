@@ -450,3 +450,21 @@ p{margin:0 0 16px}
   text-decoration: none;
   font-weight: 600;
 }
+/* Keep the expanded navigation readable across viewport sizes. */
+.brand { flex-shrink: 0; white-space: nowrap; }
+.nav-links { min-width: 0; }
+.nav-links a { white-space: nowrap; flex-shrink: 0; }
+@media (min-width: 901px) and (max-width: 1120px) {
+  .nav-inner { gap: 20px; }
+  .nav-links { gap: 16px; }
+}
+@media (max-width: 900px) {
+  .nav-links { padding-bottom: 3px; }
+}
+
+@media (min-width: 901px) and (max-width: 1020px) {
+  .nav-inner { padding: 14px 0; align-items: flex-start; flex-direction: column; gap: 10px; }
+  .nav-links { width: 100%; overflow-x: auto; }
+  .nav-links a { padding: 6px 0 11px; }
+  .nav-links a.active:after { bottom: 4px; }
+}
