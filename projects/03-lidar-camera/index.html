@@ -448,20 +448,6 @@ either a detector bounding box or a prompted segmentation mask before robust dep
 statistics are computed.
 </p>
 
-<figure class="project-figure half-width">
-  <img
-    src="../../assets/images/projects/lidar-camera/project03_architecture.png"
-    alt="Project 03 LiDAR-camera fusion processing architecture"
-    loading="lazy">
-
-  <figcaption>
-    <strong>Figure 2 — LiDAR-Camera Fusion Architecture</strong>
-    RGB camera data are processed with YOLO-World and FastSAM, while 3D LiDAR points
-    are transformed with TF and camera intrinsics before image-plane association,
-    depth clustering, and object-level 3D measurement.
-  </figcaption>
-</figure>
-
 <div class="arch-list">
   <div><strong>Semantic perception</strong></div>
   <div>YOLO-World open-vocabulary object detection with a warehouse-oriented vocabulary.</div>
@@ -533,7 +519,7 @@ a 30° left-view condition, a 3 m increased-range condition, and a 30° right-vi
       alt="LiDAR-camera fusion result at yaw minus 30 degrees"
       loading="lazy">
     <figcaption>
-      <strong>Figure 3A — Viewpoint: Yaw −30°</strong>
+      <strong>Figure 2A — Viewpoint: Yaw −30°</strong>
       Fusion output after rotating the robot 30° toward the left-side viewpoint while
       preserving the same LiDAR-camera extrinsic calibration.
     </figcaption>
@@ -545,7 +531,7 @@ a 30° left-view condition, a 3 m increased-range condition, and a 30° right-vi
       alt="LiDAR-camera fusion result from 3 meters farther away"
       loading="lazy">
     <figcaption>
-      <strong>Figure 3B — Range: +3 m</strong>
+      <strong>Figure 2B — Range: +3 m</strong>
       Fusion output after returning to the baseline heading and moving the robot 3 m
       farther from the observed objects.
     </figcaption>
@@ -557,7 +543,7 @@ a 30° left-view condition, a 3 m increased-range condition, and a 30° right-vi
       alt="LiDAR-camera fusion result at yaw plus 30 degrees"
       loading="lazy">
     <figcaption>
-      <strong>Figure 3C — Viewpoint: Yaw +30°</strong>
+      <strong>Figure 2C — Viewpoint: Yaw +30°</strong>
       Fusion output after rotating 30° toward the opposite viewpoint. The test exposes
       different visible object geometry while using the same perception and association pipeline.
     </figcaption>
@@ -580,7 +566,7 @@ minimum-support thresholds for object-level depth estimation.
     loading="lazy">
 
   <figcaption>
-    <strong>Figure 4 — LiDAR Support Across Pose / Range Conditions</strong>
+    <strong>Figure 3 — LiDAR Support Across Pose / Range Conditions</strong>
     Mean traffic-cone LiDAR support before and after depth filtering. The +3 m range
     condition shows the clearest decrease in associated LiDAR points.
   </figcaption>
@@ -616,7 +602,7 @@ stage to be isolated with a single controlled variable.
       alt="Fusion output with zero-degree extrinsic yaw perturbation"
       loading="lazy">
     <figcaption>
-      <strong>Figure 5A — Extrinsic Yaw Error: 0°</strong>
+      <strong>Figure 4A — Extrinsic Yaw Error: 0°</strong>
       Nominal LiDAR-camera calibration used as the reference condition.
     </figcaption>
   </figure>
@@ -627,7 +613,7 @@ stage to be isolated with a single controlled variable.
       alt="Fusion output with one-degree extrinsic yaw perturbation"
       loading="lazy">
     <figcaption>
-      <strong>Figure 5B — Extrinsic Yaw Error: +1°</strong>
+      <strong>Figure 4B — Extrinsic Yaw Error: +1°</strong>
       Small artificial calibration error introduced while preserving the scene and algorithm.
     </figcaption>
   </figure>
@@ -638,7 +624,7 @@ stage to be isolated with a single controlled variable.
       alt="Fusion output with three-degree extrinsic yaw perturbation"
       loading="lazy">
     <figcaption>
-      <strong>Figure 5C — Extrinsic Yaw Error: +3°</strong>
+      <strong>Figure 4C — Extrinsic Yaw Error: +3°</strong>
       Geometric support decreases substantially as projected points drift away from their
       intended visual regions.
     </figcaption>
@@ -650,7 +636,7 @@ stage to be isolated with a single controlled variable.
       alt="Fusion output with five-degree extrinsic yaw perturbation"
       loading="lazy">
     <figcaption>
-      <strong>Figure 5D — Extrinsic Yaw Error: +5°</strong>
+      <strong>Figure 4D — Extrinsic Yaw Error: +5°</strong>
       Larger projection error can cause points to enter unrelated image regions and
       produce incorrect depth-surface association rather than a simple monotonic loss of support.
     </figcaption>
@@ -665,7 +651,7 @@ stage to be isolated with a single controlled variable.
     loading="lazy">
 
   <figcaption>
-    <strong>Figure 6 — Extrinsic-Yaw Sensitivity</strong>
+    <strong>Figure 5 — Extrinsic-Yaw Sensitivity</strong>
     Filtered LiDAR support decreases strongly by 3° of injected yaw error.
     The partial increase at 5° should not be interpreted as recovery; projection can
     begin capturing geometrically incorrect surfaces as the misalignment grows.
@@ -763,29 +749,6 @@ The project therefore goes beyond a visual overlay demonstration: it evaluates h
 association quality changes under controlled pose, range, and calibration perturbations,
 and it documents both successful operating conditions and observed failure modes.
 </p>
-
-<!-- ====================================================== -->
-<!-- 9. TECHNICAL REPORT / REPOSITORY -->
-<!-- ====================================================== -->
-
-<h2>9. Technical Report</h2>
-
-<div class="card">
-  <h3 style="margin-top:0">Technical Report</h3>
-  <p>
-    The full report contains the coordinate-transform derivation, algorithm-selection
-    rationale, controlled experimental methodology, quantitative interpretation,
-    limitations, and detailed failure analysis.
-  </p>
-
-  <p>
-    <span class="action-btn" style="opacity:.55;cursor:default;pointer-events:none;">
-      Download Report — Coming Soon
-    </span>
-  </p>
-
-  
-</div>
 
 <!-- ====================================================== -->
 <!-- NAVIGATION -->
