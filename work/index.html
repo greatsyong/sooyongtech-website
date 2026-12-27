@@ -6,8 +6,114 @@
   <meta name="description" content="Sooyong Kim — professional engineering work in robotics-based industrial automation and manufacturing.">
   <title>Professional Work — Sooyong Kim</title>
   <link rel="stylesheet" href="../assets/css/site.css">
+  <style>
+    .work-page .work-hero {
+      padding: 76px 0 52px;
+    }
+    .work-hero h1 {
+      font-size: clamp(40px, 5.4vw, 70px);
+      line-height: 1.08;
+      max-width: 960px;
+      margin-bottom: 20px;
+    }
+    .work-hero .lead { max-width: 810px; margin-bottom: 0; }
+    .work-main { padding-bottom: 38px; }
+    .work-section {
+      display: grid;
+      grid-template-columns: minmax(190px, 270px) minmax(0, 1fr);
+      column-gap: clamp(32px, 6vw, 82px);
+      align-items: start;
+      padding: 52px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .work-section-heading {
+      color: var(--accent);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .09em;
+      line-height: 1.65;
+      text-transform: uppercase;
+      margin: 3px 0 0;
+    }
+    .work-content { min-width: 0; }
+    .work-content p {
+      color: #b8c9d9;
+      font-size: 16px;
+      line-height: 1.75;
+      max-width: 790px;
+    }
+    .work-content p:last-child { margin-bottom: 0; }
+    .work-company {
+      font-size: clamp(31px, 4vw, 43px);
+      line-height: 1.05;
+      margin: 0 0 10px;
+    }
+    .work-content .work-role {
+      font-size: 21px;
+      line-height: 1.4;
+      margin: 0 0 8px;
+    }
+    .work-content .work-date {
+      font-size: 12px;
+      letter-spacing: .07em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 20px;
+    }
+    .work-feature {
+      border-left: 3px solid var(--accent);
+      padding-left: clamp(18px, 3vw, 30px);
+    }
+    .work-feature h3 {
+      font-size: clamp(25px, 3vw, 36px);
+      line-height: 1.22;
+      margin: 0 0 20px;
+      max-width: 780px;
+    }
+    .work-initiatives {
+      margin: 0;
+      border-top: 1px solid var(--line);
+    }
+    .work-initiative {
+      display: grid;
+      grid-template-columns: minmax(0, .88fr) minmax(0, 1.4fr);
+      gap: clamp(22px, 3vw, 36px);
+      padding: 25px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .work-initiative:first-child { padding-top: 22px; }
+    .work-initiative:last-child { padding-bottom: 0; border: 0; }
+    .work-initiative h3 {
+      font-size: 19px;
+      line-height: 1.42;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+    .work-initiative p { margin: 0; font-size: 15px; }
+    .work-disclosure { padding: 24px 0 0; }
+    .work-disclosure p {
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.65;
+      margin: 0;
+    }
+    @media (max-width: 900px) {
+      .work-section {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 20px;
+        padding: 40px 0;
+      }
+      .work-page .work-hero { padding: 58px 0 36px; }
+      .work-section-heading { margin-top: 0; }
+    }
+    @media (max-width: 560px) {
+      .work-initiative { grid-template-columns: minmax(0,1fr); gap: 8px; padding: 20px 0; }
+      .work-hero h1 { font-size: clamp(34px, 8vw, 46px); }
+      .work-main { padding-bottom: 24px; }
+    }
+  </style>
 </head>
-<body>
+<body class="work-page">
 <nav class="nav" aria-label="Main navigation">
   <div class="container nav-inner">
     <a class="brand" href="../index.html">SOOYONG KIM</a>
@@ -21,85 +127,59 @@
     </div>
   </div>
 </nav>
-<header class="hero compact">
+<header class="hero compact work-hero">
   <div class="container">
     <div class="eyebrow">Professional Work</div>
     <h1>Robotics-based<br>industrial automation.</h1>
     <p class="lead">Professional engineering work focused on applying robotics, perception, control, simulation, and Physical AI to practical manufacturing challenges.</p>
   </div>
 </header>
-<main>
-  <section class="section">
-    <div class="container">
-      <div class="section-head">
-        <div>
-          <div class="section-kicker">Current Role</div>
-          <h2>BYTESIZE</h2>
-        </div>
-      </div>
-      <article class="card">
-        <div class="project-index">DECEMBER 2026 — PRESENT</div>
-        <h3>Senior Robotics Engineer</h3>
-        <p>Developing robotics-based industrial automation solutions within the Digital Twin team, with a focus on translating engineering research into practical manufacturing applications.</p>
-        <div class="tags">
-          <span class="tag">Industrial Automation</span>
-          <span class="tag">Robotics</span>
-          <span class="tag">Digital Twin</span>
-          <span class="tag">Physical AI</span>
-        </div>
-      </article>
-    </div>
+<main class="container work-main">
+  <section class="work-section" aria-labelledby="current-role">
+    <h2 class="work-section-heading" id="current-role">Current Role</h2>
+    <article class="work-content">
+      <h3 class="work-company">BYTESIZE</h3>
+      <p class="work-role" style="color:var(--text);font-weight:600;margin:0 0 8px">Senior Robotics Engineer</p>
+      <p class="work-date">December 2026 — Present</p>
+      <p>Developing robotics-based industrial automation solutions within the Digital Twin team, with a focus on translating engineering research into practical manufacturing applications.</p>
+    </article>
   </section>
-  <section class="section" aria-labelledby="engineering-strategy">
-    <div class="container">
-      <div class="section-head">
-        <div><h2 id="engineering-strategy">Engineering Strategy &amp; Development</h2></div>
-      </div>
-      <article class="card">
-        <h3>A 10-Stage Framework for Industrial Automation Development and Scale-Up</h3>
+  <section class="work-section" aria-labelledby="engineering-strategy">
+    <h2 class="work-section-heading" id="engineering-strategy">Engineering Strategy &amp; Development</h2>
+    <article class="work-content work-feature">
+      <h3>A 10-Stage Framework for Industrial Automation Development and Scale-Up</h3>
         <p>Developed a structured framework for industrial automation, spanning technology assessment, R&amp;D, system engineering, validation, commercialization, and large-scale deployment.</p>
         <p>The framework defines stage-specific objectives, engineering procedures, deliverables, and evaluation criteria to bridge the gap between technology development and industrial implementation.</p>
-        <div class="tags">
-          <span class="tag">R&amp;D Strategy</span>
-          <span class="tag">Engineering Management</span>
-          <span class="tag">Commercialization</span>
-          <span class="tag">Industrial Scale-Up</span>
-        </div>
-      </article>
-    </div>
+    </article>
   </section>
-  <section class="section" aria-labelledby="ongoing-initiatives">
-    <div class="container">
-      <div class="section-head">
-        <div><h2 id="ongoing-initiatives">Ongoing Professional Initiatives</h2></div>
-      </div>
-      <div class="grid">
-        <article class="card">
+  <section class="work-section" aria-labelledby="ongoing-initiatives">
+    <h2 class="work-section-heading" id="ongoing-initiatives">Ongoing Professional Initiatives</h2>
+    <div class="work-content work-initiatives">
+        <article class="work-initiative">
           <h3>Flexible Manufacturing Automation</h3>
           <p>Exploring the integration of humanoid robots and collaborative robotic systems to enable flexible automation of manufacturing tasks.</p>
         </article>
-        <article class="card">
+        <article class="work-initiative">
           <h3>Intelligent Process Automation</h3>
           <p>Developing adaptive manufacturing automation solutions using industrial robotic manipulators, computer vision, AI, and process control.</p>
         </article>
-        <article class="card">
+        <article class="work-initiative">
           <h3>Automated Material Handling &amp; Intralogistics</h3>
           <p>Evaluating autonomous mobile robots (AMRs), automated guided vehicles (AGVs), and autonomous navigation technologies for industrial material handling and logistics automation.</p>
         </article>
-        <article class="card">
+        <article class="work-initiative">
           <h3>Digital Twin–Driven Automation Engineering</h3>
           <p>Utilizing digital twins and robotics simulation to support automation system design, virtual validation, and physical deployment.</p>
         </article>
-        <article class="card" style="grid-column:1/-1">
+        <article class="work-initiative">
           <h3>Engineering Organization &amp; Capability Development</h3>
           <p>Building engineering workflows, technical standards, knowledge management systems, and team development strategies to support industrial automation and technology commercialization.</p>
         </article>
-      </div>
     </div>
   </section>
   <!-- Add completed industrial projects here when approved for publication. -->
-  <div class="container" style="padding-top:24px;padding-bottom:8px">
-    <p class="muted" style="font-size:13px;margin:0">Project details and outcomes are disclosed in accordance with company confidentiality and disclosure policies.</p>
+  <div class="work-disclosure">
+    <p>Project details and outcomes are disclosed in accordance with company confidentiality and disclosure policies.</p>
   </div>
 </main>
 <footer class="footer">
